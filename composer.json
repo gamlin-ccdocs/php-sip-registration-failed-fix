@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/sip-registration-failed-fix",
+    "description": "SIP Registration Failed: Every Error Code Explained With Fixes",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "sip",
+        "registration",
+        "failed",
+        "fix"
+    ],
+    "homepage": "https://vicistack.com/blog/sip-registration-failed-fix/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\SipRegistrationFailedFix\\": "src/"
+        }
+    }
+}
